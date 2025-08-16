@@ -1,0 +1,412 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header & Navigation Bar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+color:black;
+    background-color:rgba(200,200,200,0.6);
+width:100%;
+height:100px;
+position:fixed;
+}
+
+.logo img {
+    width: 150px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: red;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+font-size:16px;
+}
+
+nav ul li a:hover {
+    color: #ff4081;
+}
+nav ul li a {
+  
+}
+nav ul li a:after {
+  content: '';
+  width: 100%;
+  height:5px;
+  display: flex;
+top:0;
+right:0;
+  transition: 0.6s;
+border-radius:5px;
+}
+
+nav ul li a:hover::after {
+content: '';
+  width: 0%;
+  background:red;
+}
+
+
+
+/* Hero Section */
+.hero {
+    background: url('mbum.png') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size:20px;
+color:white;
+text-shadow: 2px 2px 5px pink;
+
+}
+
+.hero .btn {
+    background-color: #ff4081;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: #ff6381;
+}
+
+/* About Section */
+.about {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.stat-item {
+    background-color:lightpink;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+width:275px;
+border-radius:50px;
+}
+
+.stat-item h3 {
+    font-size: 2rem;
+}
+
+.stat-item p {
+    font-size: 1.1rem;
+}
+
+/* Courses Section */
+.courses {
+    background-color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+color:thickgrey;
+text-shadow:2px 2px 20px hotpink;
+text-align:center;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.course-container {
+    display:inline-block;
+    justify-content: space-around;
+}
+
+.course-card{
+    background-color:lightgreen;
+    padding: 20px;
+    width:500px;
+height:260px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+border-radius:50px;
+margin:10px;
+text-decoration:none;
+}
+
+.course-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+.course-card h3 a{
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+text-decoration:none;
+color:purple;
+}
+.course-card h3 a{
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+text-decoration:none;
+color:red;
+}
+
+.course-card p {
+    font-size: 1.1rem;
+}
+
+/* Footer Section */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-about,
+.footer-links {
+    max-width: 200px;
+}
+
+.footer-about p {
+    margin-bottom: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer p {
+    margin-top: 20px;
+}
+.admission h1{
+font-size:35px;
+text-align:center;
+}
+.admission p{
+margin-right:50px;
+margin-left:50px;
+font-size:25px;
+text-align:center;
+}
+.admission div p{
+margin-right:50px;
+margin-left:50px;
+font-size:25px;
+text-align:center;
+line-height:1.8;
+}
+button{
+border-radius:50px;
+margin-left:auto;
+margin-right:auto;
+}
+#login{
+background-color:green;border-radius:20px; box-shadow:0 0 15px black;
+padding:0px 7px;
+border:1px groove white;
+}
+#login h1 a{
+color:white;
+text-decoration:none;
+}
+
+.img img{
+border:5px solid black;
+background-color:red;
+text-decoration:none;
+color:white;
+border-radius:20px;
+padding:5px;
+font-size:35px;
+
+}
+
+.hostel a{
+border:5px solid black;
+background-color:red;
+text-decoration:none;
+color:white;
+border-radius:20px;
+padding:5px;
+font-size:35px;
+
+}
+div b a{
+display:inline;
+margin-left:250px;
+margin-right:250px;
+
+}
+
+.img{
+margin-left:35%;
+margin-right:45%;
+}
+    /* Basic styles for navigation */
+    .nav-list {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+    }
+
+    .nav-list li {
+        position: relative;
+    }
+
+    .nav-list li a {
+        text-decoration: none;
+        padding: 15px;
+        display: block;
+    }
+
+    /* Dropdown styling */
+    .dropdown .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1;
+        min-width: 200px;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+    .dropdown .dropdown-content a {
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        color: black;
+    }
+
+    .dropdown .dropdown-content a:hover {
+        background-color: #f1f1f1;
+    }
+
+    /* Second-level dropdown styling */
+    .sub-dropdown {
+        display: none;
+        position: absolute;
+        left: 100%;
+        top: 0;
+min-width: 200px;
+background-color: #f9f9f9;
+    }
+
+    /* Display sub-dropdown when hovering over Program A */
+    .dropdown .dropdown-content .dropdown:hover .sub-dropdown {
+        display:block;
+    }
+.dropdown .dropdown-content .sub-dropdown a:hover {
+        background-color: #f1f1f1;
+    }
+section.courses{
+background-image:url("123.webp");
+background-size:100%;
+background-repeat:no-repeat;
+background-attachment:fixed;
+}
+.apply-button {
+            display: inline-block;
+            background-color: #ff5722;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .apply-button:hover {
+            background-color: #e64a19;
+            transform: scale(1.05);
+        }
+
+        .apply-button:active {
+            background-color: #d84315;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+            transform: scale(0.98);
+        }
+div.scroll-container {
+  background-color:#333;
+  overflow: auto;
+  white-space: nowrap;
+  padding:5px;
+height:250px;
+}
+.scroll-container img:hover {
+  transform: scale(1.3);
+border:5px groove black;
+transition: 
+}
+
+

@@ -1,0 +1,53 @@
+body{
+    background-image: url('lib2.jpg');
+background-size:100%;
+background-repeat:no-repeat;
+background-attachment:fixed;
+}
+p.groove {
+    width: 350px;
+    margin: 0;
+    padding: 4px;
+    border: 2px solid black;
+    border-style: groove;
+    border-width: 2px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    color: white;
+    background-color:rgba(0,0,0,0.5);
+}
+.lib-text{
+    background-color:rgba(0,0,0,0.5);
+    color:white;
+    padding:10px;
+    font-size:large;
+}
+.right-image{
+    float:right;
+    width:600px;
+    margin-left:20px;
+    border:2px solid red;
+}
+.map{
+    color:red;
+    position:relative;
+    font-family:Arial;
+}
+*{
+    box-sizing:border;
+}
+.column {
+    float: left;
+    width: 30.33%;
+    padding: 0px;
+    border:2px solid red;
+  }
+  
+  /* Clearfix (clear floats) */
+  .row::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+.row .column{margin:20px;}

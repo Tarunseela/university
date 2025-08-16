@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="ph">
+        <h1>Sports_Faculty</h1>
+        <div calss="text">
+            <p class="groove"> HOME > CAMPUS_LIFE > SPORTS_FACULTY</p><br>
+            <br>
+            <p class="sports">Sports@MBU</p>
+            <img src="sp.3.jpg" class="right-image" alt="MBU Sports Image 2">
+            <p class="sports-text">MBU places a high value on students’ active participation in various sports, recognizing its significance in today’s fast-paced world. Engaging in sports not only contributes to the development of an individual’s personality but also promotes their overall health and fitness. To support this ethos, the Department of Physical Education at MBU boasts state-of-the-art sports facilities, including a fully equipped gym and fitness area.</p>
+            <p class="sports-text">Regular intrauniversity events are organized, offering students opportunities to showcase their skills and sportsmanship. Moreover, dedicated training sessions prepare students to excel in intercollegiate, inter-zonal, and inter-university championships and athletic meets. The teaching-learning process emphasizes mastering exercises, understanding the role of physical activity, and acquiring skills in various games. Additionally, students are guided on approaching competitive events, fostering a holistic understanding of sportsmanship.</p>
+
+            <p class="sports-text">At MBU, our primary objective is to instill sports consciousness among our students, encouraging them to embrace an active lifestyle. We are committed to nurturing skill development, providing recreational outlets, and promoting the core values of integrity among not just our students but also our faculty and staff. Through these efforts, we aim to create a vibrant and inclusive sports culture within our university community.</p>
+            <h2 class="ph">Key Objectives of the Sports Program at MBU:</h2>
+            <p class="sports-text">1.To instill sports consciousness among students and create a physically and mentally active community.</p>
+            <p class="sports-text">2.To offer opportunities for personal growth, physical development, and stress management.</p>
+            <p class="sports-text">3.To build a sports culture that emphasizes fitness, integrity, teamwork, and sportsmanship.</p>
+            <p class="sports-text">4.To provide resources and guidance for students aiming to pursue sports at higher levels, both professionally and academically.</p>
+            <!-- Hidden Checkbox to control the form -->
+            <input type="checkbox" id="toggleForm" class="toggle-checkbox" hidden>
+            <!-- Label that acts as a button -->
+            <label for="toggleForm" id="openFormBtn">Register for Sports Activities</label>
+
+            <!-- The Registration Form -->
+            <div id="registrationForm" class="sports-form">
+                <h2>Register for Sports Activities</h2>
+                <form action="submit_registration.php" method="POST">
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="num">Mobile_Number:</label><br>
+                    <input type="num" id="num" name="num" required><br><br>
+
+                    <label for="course">Course:</label><br>
+                    <input type="course" id="course" name="course" required><br><br>
+
+                    <label for="roll">Roll_Number:</label><br>
+                    <input type="roll" id="roll" name="roll" required><br><br>
+
+                    <label for="sec">Section:</label><br>
+                    <input type="sec" id="sec" name="sec" required><br><br>
+
+                    <label for="sport">Select Sport:</label><br>
+                    <select id="sport" name="sport" required>
+                        <option value="football">Football</option>
+                        <option value="basketball">Basketball</option>
+                        <option value="cricket">Cricket</option>
+                        <option value="volleyball">Volleyball</option>
+                        <option value="badminton">Badminton</option>
+                    </select><br><br>
+
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age" required><br><br>
+
+                    <label for="comments">Any comments:</label><br>
+                    <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>
+
+                    <input type="submit" value="Register">
+                </form>
+            </div>
+
+            <p class="sports-text">We encourage everyone to participate and embrace an active lifestyle...</p>
+        </div>
+    </div>
+</body>
+</html>

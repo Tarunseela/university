@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohan Babu University, Tirupati - Excellence in Education">
+    <meta name="keywords" content="University, Education, Tirupati, Mohan Babu, Courses, Admissions">
+    <title>Mohan Babu University - Tirupati</title>
+    
+    <!-- Link to external CSS for advanced styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Import Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Add JavaScript for interactive features -->
+    <script>
+    // Smooth scroll for navigation links
+    document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                var targetId = this.getAttribute('href').slice(1);
+                var target = document.getElementById(targetId);
+                if (target) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: target.offsetTop - 100, // offset for fixed header
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Image carousel auto-scroll in .scroll-container
+        const scrollContainer = document.querySelector('.scroll-container');
+        if (scrollContainer) {
+            let scrollAmount = 0;
+            let autoScroll = setInterval(function() {
+                scrollAmount += 2;
+                if (scrollAmount > scrollContainer.scrollWidth - scrollContainer.clientWidth) {
+                    scrollAmount = 0;
+                }
+                scrollContainer.scrollLeft = scrollAmount;
+            }, 30);
+
+            // Pause auto-scroll on hover
+            scrollContainer.addEventListener('mouseenter', function() {
+                clearInterval(autoScroll);
+            });
+            scrollContainer.addEventListener('mouseleave', function() {
+                autoScroll = setInterval(function() {
+                    scrollAmount += 2;
+                    if (scrollAmount > scrollContainer.scrollWidth - scrollContainer.clientWidth) {
+                        scrollAmount = 0;
+                    }
+                    scrollContainer.scrollLeft = scrollAmount;
+                }, 30);
+            });
+        }
+
+        // Highlight Apply button on click
+        var applyBtn = document.querySelector('.apply-button');
+        if (applyBtn) {
+            applyBtn.addEventListener('click', function() {
+                this.style.backgroundColor = '#45a049';
+            });
+        }
+    });
+    </script>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">
+            <img src="logo-with-tagline-FINAL-1.png" alt="Mohan Babu University Logo" height=50px width=100px>
+        </div>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li class="dropdown">
+                <a href="#courses" class="dropbtn">Programs</a>
+                <div class="dropdown-content">
+                    <div class="dropdown">
+                        <a href="school of computing.html" class="dropbtn">School of Computing</a>
+                        <div class="sub-dropdown">
+                            <a href="school of computing.html">Dept. of cse</a>
+                            <a href="school of computing.html">dept. of AI&ML</a>
+                            <a href="school of computing.html">Dept. of DataScience</a>
+                            <a href="school of computing.html">Dept. of Computer Applicatons</a>
+                        </div>
+                    </div>
+                    <div class="dropdown-content">
+                    <div class="dropdown">
+                        <a href="school of eng.html" class="dropbtn">School of Engineering</a>
+                        <div class="sub-dropdown">
+                            <a href="school of eng.html">Dept. of ece</a>
+                            <a href="school of eng.html">dept. of eee</a>
+                            <a href="school of eng.html">Dept. of Mechanical Engineering</a>
+                            <a href="school of eng.html">Dept. of Civil Engineering</a>
+                        </div>
+                    </div>
+
+
+                    <a href="1-3.html">School of Commerce and Management</a>
+                    <a href="1-4.html">School of Agriculture</a>
+                    <a href="1-5.html">School of Pharmaceutical Sciences</a>
+                    <a href="1-6.html">School of Paramedical Allied & HealthCare Sciences</a>
+
+                </div>
+            </li>
+              <li class="dropdown">
+                <a href="#admission" class="dropbtn">Admissions</a>
+                <div class="dropdown-content">
+                    <div class="dropdown">
+                        <a href="admissionhtml.html" class="dropbtn">admission form</a>
+                    </div>
+                </div>
+            </li>
+<li class="dropdown">
+                <a href="#admission" class="dropbtn">News and Events</a>
+                <div class="dropdown-content">
+                    <div class="dropdown">
+                        <a href="Events.html" class="dropbtn">Events</a>
+                        <a href="News articles.html" class="dropbtn">News&Articles</a>
+                    </div>
+                </div>
+            </li>
+<li class="dropdown">
+                <a href="placements.html" class="dropbtn">placements</a>
+                <div class="dropdown-content">
+                    <div class="dropdown">
+                        <a href="placements.html" class="dropbtn">placements</a>
+                    </div>
+                </div>
+            </li>
+
+<li class="dropdown">
+                <a href="#admission" class="dropbtn">Campus Life</a>
+                <div class="dropdown-content">
+                    <div class="dropdown">
+                        <a href="sports.html" class="dropbtn">Sports</a>
+                        <a href="library.html" class="dropbtn">Central Library</a>
+                    </div>
+                </div>
+            </li>
+
+
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav><div id="login"><h1><a href="login.html">Login</a></h1></div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to Mohan Babu University</h1>
+            <p>Shaping the Future with Excellence in Education and Research</p>
+            <a href="#about" class="btn">Learn More ></a>
+
+</section><div class="scroll-container">
+  <img src="topview.png" alt="Cinque Terre" width="320" height="220">
+  <img src="mbumblock.png" alt="Forest" width="320" height="220">
+  <img src="mns.png" alt="Northern Lights" width="320" height="220">
+  <img src="123.webp" alt="Mountains" width="320" height="220">
+<img src="mechblock.png" alt="Cinque Terre" width="320" height="220">
+  <img src="mainhostel.png" alt="Forest" width="320" height="220">
+  <img src="g.png" alt="Northern Lights" width="320" height="220">
+  <img src="mbu.jpg" alt="Mountains" width="320" height="220">
+</div>
+        </div>
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Mohan Babu University</h2>
+        <p>Mohan Babu University, located in Tirupati, offers a wide range of undergraduate and postgraduate programs
+            designed to inspire and nurture the next generation of leaders. With world-class faculty, research opportunities,
+            and industry collaborations, our students are equipped for success in every field.</p>
+        <div class="stats">
+            <div class="stat-item">
+                <h3>200+</h3>
+                <p>Faculty Members</p>
+            </div>
+            <div class="stat-item">
+                <h3>50+</h3>
+                <p>Programs Offered</p>
+            </div>
+<div class="stat-item">
+                <h3>2050+</h3>
+                <p>placements</p>
+            </div>
+        </div><br>
+<div>
+<p>Mohan Babu University stands tall among India’s premier institutions, having an array of prestigious rankings and accreditations. Ranked in the 150-200 band of NIRF Rankings and the 51-100 band for NIRF Innovation Ranking, it has also secured the coveted Diamond band in the QS-IGauge. Its academic prowess is further validated by NAAC A+ and NBA accreditations, along with a platinum category distinction in the AICTE-CII survey. Remarkably, the university has emerged among the top 20 in the 2023 SII Green Rankings, showcasing its commitment to sustainability. These achievements solidify Mohan Babu University’s position as a trailblazer in higher education, dedicated to academic excellence, innovation, and environmental stewardship.
+<p/><p>
+With strong ties to over 110 MNC recruiters, the university facilitated an impressive 2050+ placement offers for students during 2022-23. During placements, students received lucrative offer, including two securing INR 60 LPA from Google, one INR 44 LPA offer from Amazon, and another from Yugabyte. Notably, four students were offered INR 29 LPA by Amazon, underscoring their exceptional qualifications.
+</p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKteTl5rVQek0YgbaURZTgf5l5yICuu7tCZA&s" height=300px width=500px><p>
+The University has academic collaborations with the top 100 global universities such as the University of Wisconsin (USA) and RWTH Aachen (Germany), facilitating student exchange and study abroad programs to enrich the educational experience.
+<p/><p>
+Facilities include a central library with 142,512 volumes, 21,504 titles, and 8,125 journals. The 100-acre CCTV-secured campus features future-ready labs and a 5-star rated hostel, fostering an ideal learning environment. Embracing research-driven teaching, it spearheads the V-hub Innovation Centre, AICTE-IDEA Lab, and over 30 research labs. With 175+ patents and over 1200+ Scopus/WoS-indexed faculty papers, it epitomizes excellence.
+<p/>
+<p>
+MBU’s advanced curriculum, expert mentorship, best facilities with a safe 5-star campus, and 65+ clubs nurture innovation, learning, discipline and leadership. In our changing world, only future-ready talent can take the baton ahead. Hence, MBU focuses on delivering academic brilliance, discipline and dynamism.
+<p/><p>
+Groomed in this inspiring culture, thousands prepare for success. I’m pleased to see them soaring with rewarding Google and Amazon opportunities this year. I’m confident each student is nurtured and supported to make a unique difference.</p><div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <h2>OUR PROGRAMS</h2>
+        <div class="course-container"><table><tr><td>
+            <div class="course-card">
+                <h3>School of Computing</h3>
+                <p>MB School of Computing is committed to research,undertaking projects funded by various agencies including DST,INUP,ISRO RESPOND,and UGC.</p>
+<h3><a href="school of computing.html">More Details-></a></h3>
+            </div></td><td>
+            <div class="course-card">
+                <h3>School of Engineering</h3>
+                <p>MB School of Engineering is committed to research, undertaking projects funded by various agencies including DST, INUP, ISRO RESPOND, and UGC.</p>
+<h3><a href="school of eng.html">More Details-></a></h3>
+
+            </div></td></tr><tr><td>
+            <div class="course-card">
+                <h3>School of Commerce and Management</h3>
+                <p>The School of Commerce and Management stands as an inspiration for academic excellence, cultivating future leaders in the dynamic...</p>
+<h3><a href="1-3.html"><h3>More Details-></h3></a>
+
+        </div></td><td>
+<div class="course-card">
+                <h3>School of Agriculture</h3>
+                <p>School of Agriculture aims to bring new paradigms in learning various sciences and technologies embraced in the field of agriculture and allied fields like Horticulture, Agribusiness Management, Animal Husbandry, Food Science...</p>
+<h3><a href="1-4.html"><h3>More Details-></h3></a>
+
+        </div></td></tr><tr><td>
+<div class="course-card">
+                <h3>School of Pharmaceutical Sciences</h3>
+                <p>MB School of Pharmaceutical Sciences provides excellent opportunities for aspiring pharmacists in both pharmaceutical industries and healthcare multinational corporations in India.</p>
+<h3><a href="1-5.html"><h3>More Details-></h3></a>
+
+        </div></td><td>
+<div class="course-card">
+                <h3>School of Paramedical Allied & HealthCare Sciences</h3>
+                <p>The School of Paramedical and Allied Health Sciences at Mohan Babu University was established with the objective to produce well-trained paramedical and allied health...</p>
+<h3><a href="1-6.html"><h3>More Details-></h3></a>
+
+        </div></td></tr></table>
+
+    </section>
+
+    <!-- Admission Section -->
+<section class="admission" id="admission">
+    <h1>ADMISSION PROCESS</h1>
+    <p>Admission to Mohan Babu University offers a gateway to academic excellence.</p>
+
+    <p>Admissions are open for the Class of 2024.</p>
+    <p>
+        For B.Tech programs, to avail scholarships applicants must take the MBUCET, our in-house entrance test, assessing readiness for our engineering programs. MBUCET is conducted in two phases annually. Students who qualify in MBUCET 1 and enroll within 45 days of publication of results will receive a scholarship of Rs.50000. Similarly, students who qualify in MBUCET 2 and enroll within 45 days of publication of results will receive a scholarship of Rs.25000.
+    </p>
+    <p>
+        Other program applicants undergo a merit-based selection process, welcoming the brightest minds to our vibrant academic community.
+    </p>
+    <p>
+        Join us at Mohan Babu University and unlock your potential for success.
+    </p>
+    <br><center>
+    <a href="admissionhtml.html" class="apply-button"><b>Apply Now</b></a></center>
+    <br><br><hr>
+</section>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>Contact Us</h3>
+                <p>Mohan Babu University, Tirupati, Andhra Pradesh, India</p>
+                <p>Email: info@mohanbabu.edu | Phone: +91-9876543210</p>
+            </div>
+<div><h2>FOLLOW US<h2>
+<a href=""><img src="twitter x.png" height=50px width=50px></a>
+<a href=""><img src="linkedin.png" height=50px width=50px></a>
+<a href=""><img src="facebook.png" height=50px width=50px></a>
+<a href=""><img src="Instagram.png" height=45px width=45px></a>
+</div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#admission">Admissions</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <p>&copy; 2024 Mohan Babu University. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
